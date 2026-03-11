@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="Source\Assets.cpp" />
+    <ClCompile Include="Source\Card.cpp" />
+    <ClCompile Include="Source\Combat.cpp" />
+    <ClCompile Include="Source\Enemy.cpp" />
+    <ClCompile Include="Source\GameStates\Level1.cpp" />
+    <ClCompile Include="Source\Main.cpp" />
+    <ClCompile Include="Source\Map.cpp" />
+    <ClCompile Include="Source\Objects.cpp" />
+    <ClCompile Include="Source\sandbox.cpp" />
+    <ClCompile Include="Source\UI.cpp" />
+    <ClCompile Include="Source\Player.cpp" />
+    <ClCompile Include="Source\StateManager.cpp" />
+    <ClCompile Include="Source\GameStates\MainMenu.cpp" />
+    <ClCompile Include="Source\GameStates\SplashScreen.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Headers\Assets.h" />
+    <ClInclude Include="Headers\Card.h" />
+    <ClInclude Include="Headers\Combat.h" />
+    <ClInclude Include="Headers\Easing.h" />
+    <ClInclude Include="Headers\Enemy.h" />
+    <ClInclude Include="Headers\Graphics.h" />
+    <ClInclude Include="Headers\GameStates\Level1.h" />
+    <ClInclude Include="Headers\Map.h" />
+    <ClInclude Include="Headers\Objects.h" />
+    <ClInclude Include="Headers\Player.h" />
+    <ClInclude Include="Headers\sandbox.h" />
+    <ClInclude Include="Headers\StateManager.h" />
+    <ClInclude Include="Headers\Types.h" />
+    <ClInclude Include="Headers\UI.h" />
+    <ClInclude Include="Headers\Utilities.h" />
+    <ClInclude Include="Headers\GameStates\MainMenu.h" />
+    <ClInclude Include="Headers\GameStates\SplashScreen.h" />
+  </ItemGroup>
+</Project>

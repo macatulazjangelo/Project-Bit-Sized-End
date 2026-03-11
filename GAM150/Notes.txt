@@ -1,0 +1,79 @@
+To render the card and deck images as InterFaceItem
+- Code inside the UI.cpp (Follow void InterfaceItem::render)
+
+Don't render the same way as Players and Enemy.
+Follow UI method.
+Example (Main.cpp):
+Hover over InterfaceItem to get parameters needed. 
+InterfaceItem topbar = InterfaceItem({ AEGfxGetWinMaxX(),AEGfxGetWinMaxY() }, { float(AEGetWindowWidth()),100 },"", H_Alignment::right);
+
+1. Container to store the cards on hand
+
+//Rendering Image of Cards in Hand 
+Example:
+1st card to the right
+2nd card based center
+3rd card to the left
+
+Overlap by half: Width of the card (400px)
+
+1. Setting initial positions
+2. Render images of cards based on the set positions
+3. Constant update of cards based on the number of cards in hand
+
+| | |
+ | | 
+  |
+
+Size size based on pixels.
+
+Issues:
+1. What happens when the deck is empty
+2. Delete the cards from deck once drawn by hand
+3. What happens when Player tries to cast card but not enough energy
+4. What happens when Player tries to draw card but hand has
+
+Focus:
+1. Shuffle, Discarding, Popualting the deck with Card Objects
+3 Decks: Discard, Main Deck, Deck in the game itself
+
+Goal:  
+Logic -> Render -> Interaction with Cards.
+
+Deck Logic Function:
+1. Create a Deck with Card Objects with different attributes (Attack, Movement, Block)
+2. Shuffle Deck
+3. Create a Hand. Populated by Card Objects from the Deck itself
+4. Be able to Draw a Card from the Deck. (Delete Card from Deck once Drawn)
+5. Delete first 3 cards from the Deck when Hand is initialized (Hand automatically draws 3 cards at the start of every battle)
+
+Create Deck with Card Objects -> Shuffle the Order of Card Objects in the Deck 
+
+Hand Logic Function:
+1. Check if Player has maximum number of cards in hand (Delete random card in hand if maximum reach(?))
+2. Automatically draw 3 cards whenever battle starts (Delete cards from deck once drawn)
+3. Be able to used the Card in the hand (Once used remove from hand, place inside Discard Deck)
+
+Casting Card Sequence:
+
+Player selects card to be used 
+
+System checks if card can be casted
+
+If cast
+	Damage Enemy
+	Copy into Discard Pile
+	Remove from Hand (If card is used, copy to discard, remove from hand)
+else
+	Print Message: Cant cast
+	Force player to select another card
+
+
+Issues: 
+	1. How to get know which card Player selects
+	
+
+
+
+
+

@@ -1,0 +1,6 @@
+.tmp
+.vs
+bin/Release-x64
+bin/Debug-x64
+*.exe
+*.pdb
